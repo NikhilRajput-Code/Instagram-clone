@@ -2,13 +2,6 @@
 
 A fully responsive Instagram clone built with pure HTML, CSS, and JavaScript. This project replicates the core features of Instagram with a modern, clean UI.
 
-![Instagram Clone](https://img.shields.io/badge/Status-Live-success)
-![GitHub](https://img.shields.io/github/license/NikhilRajput-Code/Instagram-clone)
-![GitHub last commit](https://img.shields.io/github/last-commit/NikhilRajput-Code/Instagram-clone)
-
-## 🚀 Live Demo
-👉 **[View Live Demo](https://nikhilrajput-code.github.io/Instagram-clone/)**
-
 ## ✨ Features
 
 ### ✅ **Implemented Features**
