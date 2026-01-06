@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InstaClone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1><i class="fas fa-camera"></i> InstaClone</h1>
+            </div>
+            
+            <div class="nav-search">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search">
+            </div>
+            
+            <div class="nav-icons">
+                <a href="#" class="nav-icon"><i class="fas fa-home"></i></a>
+                <a href="#" class="nav-icon"><i class="fas fa-paper-plane"></i></a>
+                <a href="#" id="createPostBtn" class="nav-icon"><i class="fas fa-plus-square"></i></a>
+                <a href="#" class="nav-icon"><i class="fas fa-compass"></i></a>
+                <a href="#" class="nav-icon"><i class="fas fa-heart"></i></a>
+                <div class="profile-icon" id="profileMenuBtn">
+                    <img src="https://i.pravatar.cc/30" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Stories Section -->
+        <div class="stories-container" id="storiesContainer">
+            <div class="story add-story-btn">
+                <div class="story-circle">
+                    <img src="https://i.pravatar.cc/60" alt="Your Story">
+                    <div class="add-icon">+</div>
+                </div>
+                <p>Your story</p>
+            </div>
+            <!-- Stories will be added by JavaScript -->
+        </div>
+
+        <!-- Posts Feed -->
+        <div class="feed" id="feed">
+            <!-- Posts will be loaded here by JavaScript -->
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-profile">
+                <img src="https://i.pravatar.cc/60" alt="Profile">
+                <div>
+                    <strong>your_username</strong>
+                    <p>Your Name</p>
+                </div>
+                <a href="#" class="switch">Switch</a>
+            </div>
+            
+            <div class="suggestions">
+                <div class="suggestions-header">
+                    <h3>Suggestions For You</h3>
+                    <a href="#" class="see-all">See All</a>
+                </div>
+                <div id="suggestionsList">
+                    <!-- Suggestions loaded by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <p>About • Help • Press • API • Jobs • Privacy • Terms • Locations • Language</p>
+                <p class="copyright">© 2023 INSTACLONE</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Create Post Modal -->
+    <div class="modal" id="postModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create New Post</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="post-form">
+                <div class="form-group">
+                    <label for="postImage">Image URL</label>
+                    <input type="text" id="postImage" placeholder="https://example.com/image.jpg">
+                </div>
+                <div class="form-group">
+                    <label for="postCaption">Caption</label>
+                    <textarea id="postCaption" placeholder="What's on your mind?"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="postLocation">Location (optional)</label>
+                    <input type="text" id="postLocation" placeholder="Add location">
+                </div>
+                <button id="sharePostBtn" class="share-btn">
+                    <i class="fas fa-share"></i> Share Post
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
